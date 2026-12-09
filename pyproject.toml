@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifipolicy"
+version = "1.0.0"
+description = "Write down what your Wi-Fi must look like in a small JSON policy; WiFiPolicy listens and lists every access point that does not comply — including the ones announcing your SSID that are not yours."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "policy", "compliance", "rogue-ap", "wireless"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/WiFiPolicy"
+Issues = "https://github.com/BegdeBekir/WiFiPolicy/issues"
+
+[project.scripts]
+wifipolicy = "wifipolicy.cli:main"
+
+[tool.setuptools]
+packages = ["wifipolicy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
