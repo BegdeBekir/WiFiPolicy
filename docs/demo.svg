@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="916" height="654" viewBox="0 0 916 654" role="img" aria-label="wifipolicy — virtual radio lab capture (mac80211_hwsim)">
+<rect width="916" height="654" rx="10" fill="#0d1117"/>
+<rect width="916" height="30" rx="10" fill="#161b22"/><rect y="20" width="916" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="458" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">wifipolicy — virtual radio lab capture (mac80211_hwsim)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">wifipolicy --policy policy.json --pcap wifi_lab.pcap</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">SSID              BSSID              BAND  SECURITY         PMF       MANAGED  VERDICT    DEVIATIONS</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">----------------  -----------------  ----  ---------------  --------  -------  ---------  --------------------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">CORP-5G           02:00:00:00:94:00  5     wpa3-sae         required           VIOLATION  forbidden-ssid</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">CORP-EAP          02:00:00:00:91:00  2.4   wpa2-enterprise  off                VIOLATION  forbidden-ssid</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">CORP-TRANS        02:00:00:00:8b:00  2.4   wpa3-transition  optional           VIOLATION  forbidden-ssid</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">CORP-WIFI         02:00:00:00:8a:00  2.4   wpa2-psk         optional           VIOLATION  forbidden-ssid</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">CORP-WIFI         02:00:00:00:8f:00  2.4   open             off                VIOLATION  open; forbidden-ssid</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">GUEST             02:00:00:00:8e:00  2.4   open             off       yes      VIOLATION  open; security</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">GUEST-OWE         02:00:00:00:93:00  2.4   open             off                deviation  open</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">GUEST-OWE-HIDDEN  02:00:00:00:93:01  2.4   owe              required           ok</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">HIDDEN-OPS        02:00:00:00:90:00  2.4   wpa2-psk         off                ok</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">LEGACY-TKIP       02:00:00:00:8c:00  2.4   wpa2-psk         off                deviation  tkip</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">OLD-WEP           02:00:00:00:92:00  2.4   wep              off                VIOLATION  wep</tspan></text>
+<text x="20" y="323"><tspan fill="#c9d1d9">PRINTER-SETUP     02:00:00:00:8d:00  2.4   wpa2-psk         off                deviation  wps</tspan></text>
+<text x="20" y="359"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET                             FINDING</tspan></text>
+<text x="20" y="377"><tspan fill="#484f58">--------  ---------------------------------  ------------------------------------------------------------------</tspan></text>
+<text x="20" y="395"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORP-5G (02:00:00:00:94:00)        Forbidden network name 'CORP-5G' (matches *CORP*)</tspan></text>
+<text x="20" y="413"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORP-EAP (02:00:00:00:91:00)       Forbidden network name 'CORP-EAP' (matches *CORP*)</tspan></text>
+<text x="20" y="431"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORP-TRANS (02:00:00:00:8b:00)     Forbidden network name 'CORP-TRANS' (matches *CORP*)</tspan></text>
+<text x="20" y="449"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORP-WIFI (02:00:00:00:8a:00)      Forbidden network name 'CORP-WIFI' (matches *CORP*)</tspan></text>
+<text x="20" y="467"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORP-WIFI (02:00:00:00:8f:00)      Open network 'CORP-WIFI' (not allowed)</tspan></text>
+<text x="20" y="485"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORP-WIFI (02:00:00:00:8f:00)      Forbidden network name 'CORP-WIFI' (matches *CORP*)</tspan></text>
+<text x="20" y="503"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      GUEST (02:00:00:00:8e:00)          Open network 'GUEST' (not allowed)</tspan></text>
+<text x="20" y="521"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      GUEST (02:00:00:00:8e:00)          'GUEST' on 02:00:00:00:8e:00 uses open, policy allows owe/wpa3-sae</tspan></text>
+<text x="20" y="539"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      OLD-WEP (02:00:00:00:92:00)        WEP network 'OLD-WEP' (not allowed)</tspan></text>
+<text x="20" y="557"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    LEGACY-TKIP (02:00:00:00:8c:00)    'LEGACY-TKIP' allows TKIP (not allowed)</tspan></text>
+<text x="20" y="575"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    PRINTER-SETUP (02:00:00:00:8d:00)  WPS enabled on 'PRINTER-SETUP' (not allowed)</tspan></text>
+<text x="20" y="593"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       GUEST-OWE (02:00:00:00:93:00)      Open side of OWE transition network 'GUEST-OWE'</tspan></text>
+<text x="20" y="611"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      CORP                               Managed network 'CORP' was not seen</tspan></text>
+<text x="20" y="629"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      IOT                                Managed network 'IOT' was not seen</tspan></text>
+</g>
+</svg>

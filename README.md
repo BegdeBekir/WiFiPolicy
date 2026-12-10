@@ -4,6 +4,10 @@
 
 **Write down what your Wi-Fi must look like in a small JSON policy; WiFiPolicy listens and lists every access point that does not comply — including the ones announcing your SSID that are not yours.**
 
+![WiFiPolicy — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 WiFiCrypto judges networks against best practice; WiFiPolicy judges them against *your* rules. The policy names the
 managed SSIDs and, for each, what is allowed:
 
